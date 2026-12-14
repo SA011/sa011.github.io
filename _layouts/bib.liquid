@@ -47,7 +47,19 @@
   <!-- Entry bib key -->
   <div id="{{entry.key}}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    {% comment %} Title links to the project website, else the paper, else this entry {% endcomment %}
+    {% if entry.website %}
+      {% assign title_url = entry.website %}
+    {% elsif entry.paper %}
+      {% assign title_url = entry.paper %}
+    {% elsif entry.arxiv %}
+      {% capture title_url %}https://arxiv.org/abs/{{ entry.arxiv }}{% endcapture %}
+    {% else %}
+      {% capture title_url %}#{{ entry.key }}{% endcapture %}
+    {% endif %}
+    <div class="title">
+      <a href="{{ title_url }}">{{ entry.title }}</a>
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
