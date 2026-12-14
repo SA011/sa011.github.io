@@ -39,7 +39,7 @@ jobs:
         with:
           fail: true
           # removed md files that include liquid tags
-          args: --user-agent 'curl/7.54' --root-dir ${{ github.workspace }} --exclude-path README.md --exclude-path _pages/404.md --exclude-path '_pages/achievements.*\.md' --exclude-path node_modules --exclude-path vendor --exclude-path _site --verbose --no-progress './**/*.md' './**/*.html'
+          args: --user-agent 'curl/7.54' --accept '100..=103,200..=299,429' --root-dir ${{ github.workspace }} --exclude-path README.md --exclude-path _pages/404.md --exclude-path '_pages/achievements.*\.md' --exclude-path node_modules --exclude-path vendor --exclude-path _site --verbose --no-progress './**/*.md' './**/*.html'
       - name: Report broken links 📋
         if: failure()
         run: |
