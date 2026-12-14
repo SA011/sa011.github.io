@@ -133,14 +133,14 @@
       "time": "Jun 2024 - Dec 2024",
       "summary": "Agricultural field segmentation using deep learning models to identify crop types, weeds, and soil.",
       "field": "Computer Vision, Machine Learning, Deep Learning",
-      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/msrahman\"> Dr. M. Sohel Rahman (Professor, CSE, BUET)</a>"
+      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/msrahman\"> Dr. M. Sohel Rahman (Professor, CSE, BUET)</a>, <a href=\"https://snowreen.buet.ac.bd/\"> Dr. Sara Nowreen (Professor, IWFM, BUET)</a>"
     },
     {
       "name": "Prompting and Fine-tuning Large Language Models for Automated Code Review Comment Generation",
       "time": "2023-2024",
       "summary": "Prompting and PEFT techniques, augmenting static program metadata (function call graph) and natural language summary with human evaluation to improve code review and code refinement generation tasks",
       "field": "Undergraduate Thesis, Software Engineering, Machine Learning, Natural Language Processing | <a href=\"https://arxiv.org/abs/2411.10129\">ArXiv</a>",
-      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/anindyaiqbal\"> Dr. Anindya Iqbal (Professor, CSE, BUET)</a>, <a href=\"https://toufiqueparag.github.io/toufique.github.io/\"> Dr. Toufique Ahmed (Postdoc, CS, UC Davis) </a>"
+      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/anindyaiqbal\"> Dr. Anindya Iqbal (Professor, CSE, BUET)</a>, <a href=\"https://toufiqueparag.github.io/toufique.github.io/\"> Dr. Toufique Ahmed (IBM Research) </a>"
     }
   ],
   "education": [
