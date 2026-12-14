@@ -15,4 +15,3 @@ Coach: Dr. M. Sohel Rahman <br>
 5. RUET IUPC 2022: 1st Place <br>
 6. AUST IUPC 2022: 2nd Place <br>
 7. SUST IUPC 2023: 2nd Place <br>
-
