@@ -2,9 +2,8 @@
 ^https://codeforces\.com/
 ^https://www\.linkedin\.com/
 ^https://scholar\.google\.com/
-^https://www\.noormohammadcollege\.ac\.bd/
-^https?://(www\.)?buet\.ac\.bd/
-^https?://www\.bracu\.ac\.bd/
+# Bangladeshi university sites often block or time out for checkers outside Bangladesh
+^https?://([a-z0-9-]+\.)*(ac|edu)\.bd(/|$)
 # Defunct contest sites kept only in commented-out links
 ^https://algo\.codemarshal\.org/
 ^https://codedrills\.io/

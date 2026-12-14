@@ -19,6 +19,8 @@ $green-color-bright: #11d68b !default;
 $purple-color: #b509ac !default;
 $light-purple-color: lighten($purple-color, 25%);
 $pink-color: #f92080 !default;
+$link-color-light: #0066cc !default; // standard link blue on white
+$link-color-dark: #58a6ff !default; // lighter blue for the dark theme
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
 
@@ -32,7 +34,7 @@ $black-color: #000000 !default;
 
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
+$code-bg-color-light: rgba($link-color-light, 0.05);
 $code-bg-color-dark: #2c3237 !default;
 
 // Font awesome location
