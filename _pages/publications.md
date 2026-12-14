@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: Research
-description: researches by categories in reversed chronological order.
+description: Research projects and publications, newest first.
 nav: true
 nav_order: 3
 ---

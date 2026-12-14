@@ -8,9 +8,9 @@ middle_name:
 last_name: Mosaddek
 names: [Sk., Sabit, Bin, Mosaddek]
 email: smosaddek@cs.stonybrook.edu
-description:
+description: Sk. Sabit Bin Mosaddek, Computer Science PhD student at Stony Brook University working on 3D computer vision and 3D reconstruction.
 footer_text:
-keywords: # add your own keywords or leave empty
+keywords: Sk. Sabit Bin Mosaddek, 3D computer vision, 3D reconstruction, 3D scene understanding, computer graphics, Stony Brook University, ICPC, competitive programming
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: fav.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -59,9 +59,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://sa011.github.io/assets/img/prof-pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -126,7 +126,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: sabit # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_description:
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -179,8 +179,7 @@ collections:
     output: true
     permalink: /achievements/:path/
   education:
-    output: true
-    permalink: /education/:path/
+    output: false
 
 announcements:
   enabled: true

@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 ---
 
 <p>
-I am a first-year PhD student in <a href="https://www.cs.stonybrook.edu/">Computer Science</a> at <a href="https://www.stonybrook.edu/">Stony Brook University</a>, advised by <a href="https://akshatdave.github.io/">Dr. Akshat Dave</a> at the <a href="https://akshatdave.github.io/index.html#Lab">Photon Intelligence Lab</a>.
+I am a second-year PhD student in <a href="https://www.cs.stonybrook.edu/">Computer Science</a> at <a href="https://www.stonybrook.edu/">Stony Brook University</a>, advised by <a href="https://akshatdave.github.io/">Dr. Akshat Dave</a> at the <a href="https://akshatdave.github.io/index.html#Lab">Photon Intelligence Lab</a>.
 My research interests lie in <strong>3D Computer Vision, 3D Scene Understanding</strong>, and <strong>Computer Graphics</strong> with a special interest in 3D reconstruction, and 3D foundation model.
 <br><br>
 Prior to joining Stony Brook, I received my B.Sc.Engg. in <a href="https://cse.buet.ac.bd/">Computer Science and Engineering</a> from <a href="https://buet.ac.bd/">Bangladesh University of Engineering and Technology (BUET)</a> in July 2024, where I worked with <a href="https://scholar.google.com/citations?user=jAuiNFgAAAAJ&hl=en">Dr. Anindya Iqbal</a>.
