@@ -31,85 +31,85 @@
       "title": "Chairman Fellowship (2025–2027)",
       "date": "2025-08-01",
       "awarder": "Stony Brook University",
-      "url": "https://sa011.github.io/achievements/chairman-fellowship/"
+      "url": "https://sa011.github.io/achievements/"
     },
     {
       "title": "Asia West Champion at ICPC World Finals 2022",
       "date": "2024-04-17",
       "awarder": "International Collegiate Programming Contest",
-      "url": "https://sa011.github.io/achievements/wf2022/"
+      "url": "https://icpc.global/regionals/finder/World-Finals-2022/standings"
     },
     {
       "title": "RISE-BUET Internal Student Research Grant",
       "awarder": "Bangladesh University of Engineering and Technology",
       "date": "2023-01-01",
-      "url": "https://sa011.github.io/achievements/rise/"
+      "url": "https://sa011.github.io/achievements/"
     },
     {
       "title": "Dean's List Award and University Merit Scholarship",
       "awarder": "Bangladesh University of Engineering and Technology",
       "date": "2019-2024",
-      "url": "https://sa011.github.io/achievements/deans/"
+      "url": "https://sa011.github.io/achievements/"
     },
     {
       "title": "2nd Runner Up at ICPC Asia West Continent Final 2021",
       "date": "2022-12-24",
-      "url": "https://sa011.github.io/achievements/aw2021/",
+      "url": "https://sa011.github.io/achievements/",
       "awarder": "International Collegiate Programming Contest"
     },
     {
       "title": "Grandmaster at Codeforces (Max Rating: 2403)",
       "awarder": "Codeforces",
-      "url": "https://sa011.github.io/achievements/codeforces/",
+      "url": "https://codeforces.com/profile/SA01",
       "date": "2023-05-28"
     },
     {
       "title": "286th in Google Code Jam Round 3 2021",
       "awarder": "Google Code Jam",
       "date": "2021-06-05",
-      "url": "https://sa011.github.io/achievements/code-jam-2021/"
+      "url": "https://vstrimaitis.github.io/google_codejam_stats/#/0000000000436142"
     },
     {
       "title": "232nd in Meta Hackercup Round 3 2023",
       "awarder": "Meta Hacker Cup",
       "date": "2023-11-04",
-      "url": "https://sa011.github.io/achievements/hackercup-2023/"
+      "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/scoreboard"
     },
     // {
     //   "title": "221st in Meta Hackercup Round 3 2021",
     //   "awarder": "Meta Hacker Cup",
     //   "date": "2021-10-09",
-    //   "url": "https://sa011.github.io/achievements/hackercup-2021/"
+    //   "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-3/scoreboard"
     // },
     {
       "title": "Champion in ICPC Asia Dhaka Regional Contest 2022",
       "awarder": "ICPC Dhaka Regional Contest",
       "date": "2022-03-01",
-      "url": "https://sa011.github.io/achievements/reg2022/"
+      "url": "https://sa011.github.io/achievements/"
     },
     {
       "title": "1st Runner-up in ICPC Asia Dhaka Regional Contest 2021",
       "awarder": "International Collegiate Programming Contest",
       "date": "2021-11-04",
-      "url": "https://sa011.github.io/achievements/reg2021/"
+      "url": "https://sa011.github.io/achievements/"
     }
     // {
     //   "title": "Champion in Inter University Programming Contest, RUET 2022",
     //   "awarder": "Rajshahi University of Engineering and Technology",
     //   "date": "2022-01-01",
-    //   "url": "https://sa011.github.io/achievements/ruet2022/"
+    //   "url": "https://sa011.github.io/achievements/"
     // },
     // {
     //   "title": "1st Runner-up in Inter University Programming Contest, AUST 2022",
     //   "awarder": "Ahsanullah University of Science and Technology",
     //   "date": "2022-01-01",
-    //   "url": "https://sa011.github.io/achievements/aust2022/"
+    //   "url": "https://web.archive.org/web/20230926062632/https://algo.codemarshal.org/contests/aust-2022/standings"
     // },
     // {
     //   "title": "1st Runner-up in Inter University Programming Contest, SUST 2023",
     //   "awarder": "Shahjalal University of Science and Technology",
     //   "date": "2023-01-01",
-    //   "url": "https://sa011.github.io/achievements/sust2023/"
+    //   "url": "https://toph.co/c/sust-inter-university-2023/standings"
     // }
   ],
 
@@ -136,7 +136,7 @@
       "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/msrahman\"> Dr. M. Sohel Rahman (Professor, CSE, BUET)</a>"
     },
     {
-      "name": "Advancing Automatic Code Review and Code Refinement Generation Using Large Language Models",
+      "name": "Prompting and Fine-tuning Large Language Models for Automated Code Review Comment Generation",
       "time": "2023-2024",
       "summary": "Prompting and PEFT techniques, augmenting static program metadata (function call graph) and natural language summary with human evaluation to improve code review and code refinement generation tasks",
       "field": "Undergraduate Thesis, Software Engineering, Machine Learning, Natural Language Processing | <a href=\"https://arxiv.org/abs/2411.10129\">ArXiv</a>",
