@@ -26,12 +26,12 @@ Prior to joining Stony Brook, I received my B.Sc.Engg. in <a href="https://cse.b
 I also served as a full-time Lecturer at the <a href="https://cse.bracu.ac.bd/">Department of CSE, BRAC University</a>.
 <br><br>
 Additionally, I am a <span style="color:Red">Grandmaster</span> on <a href="https://codeforces.com/profile/SA01">Codeforces</a>.
-In April 2024, my team became the <b>Asia West Champion</b> at the <a href="https://icpc.global/">46<sup>th</sup> ICPC World Final</a>.
+In April 2024, my team <a href="/potatoes/">BUET Potatoes</a> became the <b>Asia West Champion</b> at the <a href="https://icpc.global/">46<sup>th</sup> ICPC World Final</a>.
 <br><br>
 </p>
 <figure>
-<img src="/assets/img/wf2022-cropped.jpg" width="65%" alt="ICPC World Final 2022">
-<figcaption>46<sup>th</sup> ICPC World Final</figcaption>
+<a href="/potatoes/"><img src="/assets/img/wf2022-cropped.jpg" width="65%" alt="BUET Potatoes at the ICPC World Final 2022"></a>
+<figcaption>Team <a href="/potatoes/">BUET Potatoes</a> at the 46<sup>th</sup> ICPC World Final</figcaption>
 </figure>
 <br><br>
 <hr>

@@ -10,3 +10,6 @@
 ^https://codedrills\.io/
 # Local dev URLs in docs
 ^http://localhost
+# Internal page URLs (no file extension) only exist after the Jekyll build;
+# they are verified by the built-site link check instead
+^file://[^?#]*/[^./?#]+/?$

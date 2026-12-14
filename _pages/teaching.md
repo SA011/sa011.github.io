@@ -1,19 +1,31 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-# description: Materials for courses you taught. Replace this text with your description.
-
-description: "Looks like there has been a mistake. Nothing exists here."
-redirect: true
-
-nav: false
-nav_order: 6
+title: Teaching
+description: Courses I have taught and assisted.
+nav: true
+nav_order: 4
 ---
 
-You will be redirected to the main page within 3 seconds. If not redirected, please go back to the [home page]({{ site.baseurl | prepend: site.url }}).
+## Stony Brook University
 
-<!--
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+**Teaching Assistant**, [Department of Computer Science](https://www.cs.stonybrook.edu/)
 
-Organize your courses by years, topics, or universities, however you like! -->
+| Course  | Title                               |
+| ------- | ----------------------------------- |
+| CSE 307 | Principles of Programming Languages |
+
+## BRAC University
+
+**Lecturer**, [Department of Computer Science and Engineering](https://cse.bracu.ac.bd/)
+
+| Course  | Title                   |
+| ------- | ----------------------- |
+| CSE 111 | Programming Language II |
+| CSE 220 | Data Structures         |
+| CSE 221 | Algorithms              |
+| CSE 423 | Computer Graphics       |
+
+## Competitive Programming
+
+**Instructor** at [Bangladesh University of Professionals (BUP)](https://bup.edu.bd/) and [Ahsanullah University of Science and Technology (AUST)](https://www.aust.edu/).
