@@ -11,10 +11,12 @@ visible: true
 This is a software development project built using Node-react. It was hosted in render.
 
 Backend:
- - Github: [Backend](https://github.com/SA011/Dream-Sports-League-Backend)
- - Language: Node-Express
- - Database: Postgres
+
+- Github: [Backend](https://github.com/SA011/Dream-Sports-League-Backend)
+- Language: Node-Express
+- Database: Postgres
 
 Frontend:
- - Github: [Frontend](https://github.com/SA011/Dream-Sports-League-Frontend)
- - Language: React-js
+
+- Github: [Frontend](https://github.com/SA011/Dream-Sports-League-Frontend)
+- Language: React-js

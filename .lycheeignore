@@ -1,0 +1,11 @@
+# Sites that block automated link checkers (they work in a browser)
+^https://codeforces\.com/
+^https://www\.linkedin\.com/
+^https://www\.noormohammadcollege\.ac\.bd/
+^https?://(www\.)?buet\.ac\.bd/
+^https?://www\.bracu\.ac\.bd/
+# Defunct contest sites kept only in commented-out links
+^https://algo\.codemarshal\.org/
+^https://codedrills\.io/
+# Local dev URLs in docs
+^http://localhost

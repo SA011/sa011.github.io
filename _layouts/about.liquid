@@ -5,7 +5,9 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        {{ site.names[0] }} <span class="font-weight-bold"> {{ site.names[1] }} </span> {{ site.names[2] }} {{ site.names[3] }}
+        {{ site.names[0] }}
+        <span class="font-weight-bold"> {{ site.names[1] }} </span> {{ site.names[2] }}
+        {{ site.names[3] }}
       {% else %}
         {{ site.title }}
       {% endif %}
@@ -73,6 +75,10 @@ layout: default
     {% endif %}
   </article>
   <div style="height:0.5px">
-    <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=080808&w=0&t=n&d=T9HA0_IHH6EreKluQvYKPP_lw_f_KUeeYQ4nUcN79uQ&co=ffffff&cmo=3acc3a&cmn=ff5353&ct=808080'></script>
+    <script
+      type="text/javascript"
+      id="clustrmaps"
+      src="//cdn.clustrmaps.com/map_v2.js?cl=080808&w=0&t=n&d=T9HA0_IHH6EreKluQvYKPP_lw_f_KUeeYQ4nUcN79uQ&co=ffffff&cmo=3acc3a&cmn=ff5353&ct=808080"
+    ></script>
   </div>
 </div>

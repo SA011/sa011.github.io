@@ -7,4 +7,3 @@ category: Individual
 visible: true
 link: https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-3/scoreboard
 ---
-

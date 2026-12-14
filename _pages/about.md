@@ -13,7 +13,6 @@ profile:
     <p>Stony Brook University</p>
     <p><a href="mailto:smosaddek@cs.stonybrook.edu">smosaddek@cs.stonybrook.edu</a></p>
 
-
 news: true # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

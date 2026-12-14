@@ -2,7 +2,7 @@
 layout: page
 permalink: /achievements/
 title: Achievements
-description: 
+description:
 nav: true
 nav_order: 2
 display_categories: [Educational, International, Individual, National]
@@ -16,29 +16,30 @@ show_more: false
     <h2 class="category">{{ category }}</h2>
   </a>
 
-  {% assign limit = 2 %}
-  {% if page.show_more == false %}
-    {% assign limit = 100 %}
-  {% endif %}
-  {% assign categorized_achievements = site.achievements | where: "category", category %}
-  {% assign size = categorized_achievements.size %}
-  {% if categorized_achievements %}
-    {% assign sorted_achievements = categorized_achievements | sort: "importance" %}
-    <div class="container">
-      <div class="row row-cols-1 row-cols-md-1">
-      {% for achievement in sorted_achievements %}
-        {% if achievement.visible != false and achievement.importance <= limit %}
-          {% include achievements.liquid %}
-        {% endif %}
-      {% endfor %}
-      </div>
-    </div>
-    {% if size > limit %}
-      <center><a href="{{ site.url }}/{{ category | downcase }}">Show more</a></center>
-    {% endif %}
+{% assign limit = 2 %}
+{% if page.show_more == false %}
+{% assign limit = 100 %}
+{% endif %}
+{% assign categorized_achievements = site.achievements | where: "category", category %}
+{% assign size = categorized_achievements.size %}
+{% if categorized_achievements %}
+{% assign sorted_achievements = categorized_achievements | sort: "importance" %}
 
-  {% endif %}
+<div class="container">
+<div class="row row-cols-1 row-cols-md-1">
+{% for achievement in sorted_achievements %}
+{% if achievement.visible != false and achievement.importance <= limit %}
+{% include achievements.liquid %}
+{% endif %}
+{% endfor %}
+</div>
+</div>
+{% if size > limit %}
+<center><a href="{{ site.url }}/{{ category | downcase }}">Show more</a></center>
+{% endif %}
 
-  {% endfor %}
+{% endif %}
+
+{% endfor %}
 
 </div>

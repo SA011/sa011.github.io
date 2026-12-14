@@ -7,4 +7,3 @@ category: Individual
 visible: true
 link: https://codeforces.com/profile/SA01
 ---
-

@@ -7,7 +7,9 @@ importance: 8
 category: work
 visible: true
 ---
+
 A very simple chess engine implementing Alpha-Beta Prunning. It can beat stockfish level 2 with only depth 3. It does not yet use any book moves. I hope it will improve if I incorporate book move with it.
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/open.png" title="example image" class="img-fluid rounded z-depth-1" %}
@@ -33,6 +35,5 @@ The chess engine can find checkmates and positional placement of pieces.
 <div class="caption">
     A checkmate and main-menu with different options.
 </div>
-
 
 Github: [Chess Engine](https://github.com/SA011/Chess)

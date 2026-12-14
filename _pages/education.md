@@ -2,7 +2,7 @@
 layout: page
 permalink: /education/
 title: Education
-description: 
+description:
 nav: true
 nav_order: 5
 ---
@@ -21,6 +21,5 @@ nav_order: 5
       </div>
     </div>
   {% endif %}
-
 
 </div>

@@ -7,4 +7,3 @@ category: Individual
 visible: true
 link: https://vstrimaitis.github.io/google_codejam_stats/#/0000000000436142
 ---
-

@@ -22,7 +22,7 @@ pagination:
 
 You will be redirected to the main page within 3 seconds. If not redirected, please go back to the [home page]({{ site.baseurl | prepend: site.url }}).
 
-<!-- 
+<!--
 <div class="post">
 
 {% assign blog_name_size = site.blog_name | size %}

@@ -7,4 +7,3 @@ category: Individual
 visible: false
 link: https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/scoreboard
 ---
-

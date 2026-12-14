@@ -11,26 +11,21 @@
       "city": "Stony Brook, NY",
       "country": "USA"
     },
-    "profiles": [
-    ]
+    "profiles": []
   },
   "interests": [
     {
       "name": "Research",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Computer Vision", "3D Scene Understanding", "3D Reconstruction", "3D Foundation Model", "Deep Learning", "Computer Graphics"
-      ]
+      "keywords": ["Computer Vision", "3D Scene Understanding", "3D Reconstruction", "3D Foundation Model", "Deep Learning", "Computer Graphics"]
     },
     {
       "name": "Problem Solving",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Competitive Programming", "Algorithm", "Data Structure"
-      ]
+      "keywords": ["Competitive Programming", "Algorithm", "Data Structure"]
     }
   ],
-  
+
   "awards": [
     {
       "title": "Chairman Fellowship (2025–2027)",
@@ -117,34 +112,34 @@
     //   "url": "https://sa011.github.io/achievements/sust2023/"
     // }
   ],
-  
+
   "research": [
     {
       "name": "Advancing Agricultural Field Segmentation Using Deep Learning",
       "time": "Jun 2024 - Dec 2024",
       "summary": "Agricultural field segmentation using deep learning models to identify crop types, weeds, and soil.",
-      "field": "Computer Vision, Machine Learning, Deep Learning",  
-      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty_list/detail/msrahman\"> Dr. M. Sohel Rahman (Professor, CSE, BUET)</a>"
+      "field": "Computer Vision, Machine Learning, Deep Learning",
+      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/msrahman\"> Dr. M. Sohel Rahman (Professor, CSE, BUET)</a>"
     },
     // {
     //   "name": "Face aging and de-aging using generative adversarial networks",
     //   "time": "2024",
     //   "summary": "A novel approach to face aging and de-aging using generative adversarial networks (GANs) with a focus on preserving identity and facial attributes.",
-    //   "field": "Computer Vision, Machine Learning, Deep Learning",  
+    //   "field": "Computer Vision, Machine Learning, Deep Learning",
     //   "supervisor": "<a href=\"https://scholar.google.com/citations?user=wTWba0MAAAAJ&hl=en\"> Ajmain Yasar Ahmed (Lecturer, CSE, BUET)</a>"
     // },
     {
       "name": "Advancing Automatic Code Review and Code Refinement Generation Using Large Language Models",
       "time": "2023-2024",
       "summary": "Prompting and PEFT techniques, augmenting static program metadata (function call graph) and natural language summary with human evaluation to improve code review and code refinement generation tasks",
-      "field": "Undergraduate Thesis, Software Engineering, Machine Learning, Natural Language Processing | <a href=\"https://arxiv.org/abs/2411.10129\">ArXiv</a>", 
-      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty_list/detail/anindyaiqbal\"> Dr. Anindya Iqbal (Professor, CSE, BUET)</a>, <a href=\"https://toufiqueparag.github.io/toufique.github.io/\"> Dr. Toufique Ahmed (Postdoc, CS, UC Davis) </a>"   
+      "field": "Undergraduate Thesis, Software Engineering, Machine Learning, Natural Language Processing | <a href=\"https://arxiv.org/abs/2411.10129\">ArXiv</a>",
+      "supervisor": "<a href=\"https://cse.buet.ac.bd/faculty/faculty_detail/anindyaiqbal\"> Dr. Anindya Iqbal (Professor, CSE, BUET)</a>, <a href=\"https://toufiqueparag.github.io/toufique.github.io/\"> Dr. Toufique Ahmed (Postdoc, CS, UC Davis) </a>"
     },
     {
       "name": "Faster and Improved CD-MAWS with Suffix Automata",
       "time": "2024",
       "summary": "We introduce a refined CD-MAWS method for phylogeny estimation, significantly reducing computational complexity using Suffix Automata",
-      "field": "Bioinformatics, Algorithms, Data Structures | Accepted at <a href=\"https://tcsuestc.com/walcom2025/pages/accepted.html\">WALCOM 2025</a>",  
+      "field": "Bioinformatics, Algorithms, Data Structures | Accepted at <a href=\"https://tcsuestc.com/walcom2025/pages/accepted.html\">WALCOM 2025</a>",
       "supervisor": "<a href=\"https://scholar.google.com/citations?user=9d52x-cAAAAJ&hl=en\">  Dr. M. Saifur Rahman (Professor, CSE, BUET)</a>"
     }
   ],
@@ -195,7 +190,6 @@
     //   "score": "5.00 / 5.00",
     //   "courses": []
     // }
-
   ],
   "work": [
     {
@@ -254,7 +248,8 @@
       "endDate": "2023-07-28",
       "summary": "Organizer for the BUET Inter University Programming Contest and Problem Setter at the same event.",
       "highlights": []
-    },{
+    },
+    {
       "organization": "BdIO",
       "location": "Dhaka, Bangladesh",
       "position": "Problem Setter, Judge",
@@ -265,39 +260,30 @@
       "highlights": []
     }
   ],
-  "certificates": [
-  ],
+  "certificates": [],
   "skills": [
     {
       "name": "Programming Languages",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "C/C++, Python, Java, Javascript, Assembly, Bash, MySQL"
-      ]
+      "keywords": ["C/C++, Python, Java, Javascript, Assembly, Bash, MySQL"]
     },
     {
       "name": "Problem Solving",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Solved 3000+ problems"
-      ]
+      "keywords": ["Solved 3000+ problems"]
     },
     {
       "name": "Frameworks",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Node, React, PyTorch, TensorFlow"
-      ]
+      "keywords": ["Node, React, PyTorch, TensorFlow"]
     },
     {
       "name": "Others",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Ubuntu, Git, LaTeX, Markdown, HTML, Docker"
-      ]
+      "keywords": ["Ubuntu, Git, LaTeX, Markdown, HTML, Docker"]
     }
   ],
-  
+
   "projects": [
     {
       "name": "Face aging and de-aging using generative adversarial networks",

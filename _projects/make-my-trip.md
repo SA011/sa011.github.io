@@ -2,11 +2,12 @@
 layout: page
 title: Make My Trip
 description: An online ticket booking and trip planning website. It was developed as database project.
-img: 
+img:
 importance: 7
 category: work
 visible: true
 ---
+
 <div>
 Make My Trip is a platform where a company can add trips between two cities and a customer can buy tickets for those trips. It has three types of users:
 <ul>
@@ -56,4 +57,5 @@ Features and Functionalities:
 </ul>
 
 <b> Github: </b> <a href="https://github.com/RedwanulKarim612/Make-My-Trip"> Make My Trip </a> <br>
+
 </div>

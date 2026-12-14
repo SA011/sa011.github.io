@@ -18,7 +18,8 @@
         {% elsif content[0] == 'email' %}
           {% if content[1].first %}
             {% for email in content[1] %}
-              <a href="mailto:{{ email }}" target="_blank">{{ email }}</a>{% unless forloop.last %}&nbsp;&nbsp;|&nbsp;&nbsp;{% endunless %}
+              <a href="mailto:{{ email }}" target="_blank">{{ email }}</a>
+              {%- unless forloop.last %}&nbsp;&nbsp;|&nbsp;&nbsp;{% endunless %}
             {% endfor %}
           {% else %}
             <a href="mailto:{{ content[1] }}" target="_blank">{{ content[1] }}</a>
