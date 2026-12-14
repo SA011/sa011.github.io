@@ -29,6 +29,8 @@ jobs:
               "giscus.repo": "${{ github.repository }}",
               "baseurl": ""
             }
+      - name: Install ImageMagick 🖼️
+        run: sudo apt-get install -y imagemagick
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade jupyter
@@ -44,3 +46,8 @@ jobs:
           fail: true
           # only check local links
           args: --offline --root-dir ${{ github.workspace }}/_site --verbose --no-progress '_site/**/*.html'
+      - name: Report broken links 📋
+        if: failure()
+        run: |
+          msg=$(grep -E '^### Errors in|^\* \[|^- \[|\[(ERROR|[0-9]{3})\]' lychee/out.md | head -60 | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::error title=Broken links::${msg}"
